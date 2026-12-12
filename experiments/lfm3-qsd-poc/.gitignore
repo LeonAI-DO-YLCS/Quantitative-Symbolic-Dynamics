@@ -2,3 +2,4 @@
 results/*.safetensors
 adapters/
 data/out/
+.tmp-smoke/
