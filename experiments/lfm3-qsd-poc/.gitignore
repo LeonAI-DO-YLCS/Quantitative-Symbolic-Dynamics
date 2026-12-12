@@ -1,5 +1,7 @@
 .venv/
 results/*.safetensors
 adapters/
-data/out/
 .tmp-smoke/
+data/raw/
+data/out/public/
+data/build.log
