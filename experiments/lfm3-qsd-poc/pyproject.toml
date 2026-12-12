@@ -1,0 +1,30 @@
+[project]
+name = "lfm3-qsd-poc"
+version = "0.1.0"
+requires-python = "==3.13.*"
+# Versions pinned from Liquid4All/cookbook finetuning/notebooks/lfm3_sft_with_trl.ipynb (2026-12-12)
+dependencies = [
+  "torch==2.14.1",
+  "transformers==5.24.1",
+  "trl==1.16.0",
+  "peft==0.21.2",
+  "accelerate==1.15.0",
+  "datasets==5.1.0",
+  "huggingface-hub==2.3.0",
+  "tokenizers==0.23.3",
+  "safetensors==0.8.0",
+  "pytest>=8",
+  "quantitative-symbolic-dynamics",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+quantitative-symbolic-dynamics = { path = "../..", editable = true }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
